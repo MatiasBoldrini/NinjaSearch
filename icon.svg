@@ -1,0 +1,16 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fondo circular -->
+  <circle cx="64" cy="64" r="60" fill="#4285f4" stroke="#3367d6" stroke-width="4"/>
+  
+  <!-- Lupa estilizada -->
+  <circle cx="50" cy="50" r="20" fill="none" stroke="white" stroke-width="6"/>
+  <line x1="70" y1="70" x2="85" y2="85" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  
+  <!-- Flecha de navegación -->
+  <path d="M 30 80 L 50 80 L 50 70 M 50 70 L 40 80 M 50 70 L 40 60" 
+        stroke="white" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Indicador de focus -->
+  <rect x="75" y="35" width="25" height="15" rx="3" fill="white" opacity="0.8"/>
+  <rect x="78" y="38" width="19" height="9" rx="2" fill="#4285f4"/>
+</svg> 
